@@ -1,0 +1,26 @@
+### 1. Crear tarea
+POST http://localhost:8081/api/tasks
+Content-Type: application/json
+
+{
+  "titulo": "Estudiar Spring Boot",
+  "descripcion": "Repasar Clean Architecture"
+}
+
+### 2. Crear otra tarea
+POST http://localhost:8081/api/tasks
+Content-Type: application/json
+
+{
+  "titulo": "Subir proyecto a GitHub",
+  "descripcion": "Agregar el README"
+}
+
+### 3. Listar todas las tareas
+GET http://localhost:8081/api/tasks
+
+### 4. Completar tarea con id 1
+PATCH http://localhost:8081/api/tasks/1/completar
+
+### 5. Eliminar tarea con id 2
+DELETE http://localhost:8081/api/tasks/2
